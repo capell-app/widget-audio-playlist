@@ -2,7 +2,7 @@
     "name": "capell-app/widget-audio-playlist",
     "description": "Audio playlist widget for Capell pages with uploaded tracks, transcripts and chapter buttons that jump to the right moment. Needs Layout Builder.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "require": {
         "php": "^8.4",
         "capell-app/admin": "^1.0",
